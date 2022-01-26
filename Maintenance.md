@@ -1,0 +1,1 @@
+We must define a maintenance plan and execute it. In order to define it, we should take take into account the PMD and Findbugs reports. We have to prioritize bugs or code smells such tools detected and decide what we are gonna to fix. 

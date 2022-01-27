@@ -42,7 +42,7 @@ There are some changes that can be done in order to **significantly improve** ou
 
 After analyzing the possible changes and their impact. We decided to make the following changes:
                           
-| ErrorID | Class        | ErrorMsg                                                                                      | Lines                               | Priority |
+| ChangeID | Class        | ErrorMsg                                                                                      | Lines                               | Priority |
 | ------- | ------------ | --------------------------------------------------------------------------------------------- | ----------------------------------- | -------- |
 | 1       | All          | Package name contains upper case characters                                                   | 1                                   | 1        |
 | 2       | ...Exception | Parameter 'errorMessage' is not assigned and could be declared final                          | 4                                   | 3        |
@@ -62,7 +62,7 @@ Possible changes that are not going to be made:
 * **Found 'DD'-anomaly for variable 'price'**. This change is because a recently defined variable is redefined. This is ominous but don’t have to be a bug.
 * **Possible God class**. It has such a really big impact redefining this class and the different functionalities of it, that we consider is not even worth it to change it.
 
-| ErrorID | Worker             | Day to be submitted |
+| ChangeID | Worker             | Day to be submitted |
 | ------- | ------------------ | ------------------- |
 | 1       | Carlos and Alberto | 29                  |
 | 2       | Alberto            | 02-feb              |

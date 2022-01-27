@@ -3,7 +3,7 @@
 We must **define a maintenance plan** and execute it. In order to define it, we should take take into account the PMD and Findbugs reports. We have to **prioritize bugs or code smells** such tools detected and decide what we are gonna to fix.
 
 ## Maintenance Plan
-Firstly we have created a **branch** known as `Maintenance` from the main one. Then, we have **modified the pom** we already had in order to **generate** all the necessary **reports** to execute the maintenance work.
+Firstly we have **modified the pom** we already had in order to **generate** all the necessary **reports** to execute the maintenance work. Then, we have created a **branch** known as `Maintenance` from the main one.
 
 ### Plugins Added through maven
 
@@ -20,3 +20,44 @@ Firstly we have created a **branch** known as `Maintenance` from the main one. T
 [![Maintenance-p3.png](https://i.postimg.cc/wv48gghH/Maintenance-p3.png)](https://postimg.cc/mz96SxX6)
 
 ### A study of possible changes 
+
+There are some changes that can be done in order to **significantly improve** our code. As the **project** is **quite small** we can easily identify changes that can be applied to different classes. We are going to consider the following changes:
+
+| Class        | ErrorMsg                                                                                      | Lines                               | Impact | Impact description                                                                                                                               |
+| ------------ | --------------------------------------------------------------------------------------------- | ----------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| All          | Package name contains upper case characters                                                   | 1                                   | HIGH   | It affects all the classes since we have to change the name of the package                                                                       |
+| ...Exception | Parameter 'errorMessage' is not assigned and could be declared final                          | 4                                   | LOW    | if parameter will not be assigned again it is better to declare it final, we just have to declare it as final                                    |
+| Person       | Avoid excesively long variable names like essentialProfesion                                  | 6 and 10                            | LOW    | Long variables can easily be modified, but we have to use a name that is easily recognizable                                                     |
+| Person       | Variables should start with a lowercase character like 'COVIDPassport'                        | 7 and 10                            | LOW    | Long variables can easily be modified using a name that is easily recognizable                                                                   |
+| Person       | Private field X could be made final; it is only initialized in the declaration or constructor | 5,6,7 and 8                         | LOW    | if parameter will not be assigned again it is better to declare it final, we just have to declare it as final                                    |
+| Person       | Parameter X is not assigned and could be declared final                                       | 10                                  | LOW    | if parameter will not be assigned again it is better to declare it final, we just have to declare it as final                                    |
+| Transport    | Parameter X is not assigned and could be declared final                                       | 11,49,55                            | LOW    | if parameter will not be assigned again it is better to declare it final, we just have to declare it as final                                    |
+| Transport    | Found 'DD'-anomaly for variable 'price'                                                       | 56-99                               | MEDIUM | A recently defined variable was redefined. In this case, price was redefined as we are calculating it according to the level and person age      |
+| Transport    | Avoid using Literals in Conditional Statements                                                | 59,61,66,67,69,74,75,80,81,83,89,91 | MEDIUM | We can create an interface with all the variables and reductions according to the levels and person age, so it is easier to recognize and modify |
+| Transport    | Avoid unnecessary if…then..else statements when returning booleans                            | 126-138                             | LOW    | Avoid unnecessary / complicated code for helping reading comprehension                                                                           |
+| Transport    | A method should have only one exit point, and that should be the last statement in the method | 127,135                             | LOW    | We can change that by using one variable and reducing the code to just 1 exit point                                                              |
+| Transport    | Private field X could be made final; it is only initialized in the declaration or constructor | 5,9                                 | LOW    | if parameter will not be assigned again it is better to declare it final, we just have to declare it as final                                    |
+| Transport    | Avoid excesively long variable names like essentialProfesion                                  | 7                                   | LOW    | Helps reading comprehension for future developers when doing maintenance, we just have to change variable name                                   |
+| Transport    | Possible God class                                                                            | 5                                   | HIGH   | We would have to restructure the code as this error message is beacuse the Class do too many things. It is related with OOP                      |    
+
+After analyzing the possible changes and their impact. We decided to make the following changes:
+                          
+| ErrorID | Class        | ErrorMsg                                                                                      | Lines                               | Priority |
+| ------- | ------------ | --------------------------------------------------------------------------------------------- | ----------------------------------- | -------- |
+| 1       | All          | Package name contains upper case characters                                                   | 1                                   | 1        |
+| 2       | ...Exception | Parameter 'errorMessage' is not assigned and could be declared final                          | 4                                   | 3        |
+| 3       | Person       | Avoid excesively long variable names like essentialProfesion                                  | 6 and 10                            | 3        |
+| 4       | Person       | Variables should start with a lowercase character like 'COVIDPassport'                        | 7 and 10                            | 3        |
+| 5       | Person       | Private field X could be made final; it is only initialized in the declaration or constructor | 5,6,7 and 8                         | 3        |
+| 6       | Person       | Parameter X is not assigned and could be declared final                                       | 10                                  | 3        |
+| 7       | Transport    | Parameter X is not assigned and could be declared final                                       | 11,49,55                            | 3        |
+| 8       | Transport    | Avoid using Literals in Conditional Statements                                                | 59,61,66,67,69,74,75,80,81,83,89,91 | 2        |
+| 9       | Transport    | Avoid unnecessary if…then..else statements when returning booleans                            | 126-138                             | 2        |
+| 10      | Transport    | Private field X could be made final; it is only initialized in the declaration or constructor | 5,9                                 | 3        |
+| 11      | Transport    | Avoid excesively long variable names like essentialProfesion                                  | 7                                   | 3        |
+
+Possible changes that are not going to be made:
+
+* **A method should have only one exit point, and that should be the last statement in the method**. This is a minor change that is not really important. In addition, personally we think that in some cases it can simplified the code instead of making it too complicated.
+* **Found 'DD'-anomaly for variable 'price'**. This change is because a recently defined variable is redefined. This is ominous but don’t have to be a bug.
+* **Possible God class**

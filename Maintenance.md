@@ -62,7 +62,7 @@ Possible changes that are not going to be made:
 * **Found 'DD'-anomaly for variable 'price'**. This change is because a recently defined variable is redefined. This is ominous but don’t have to be a bug.
 * **Possible God class**. It has such a really big impact redefining this class and the different functionalities of it, that we consider is not even worth it to change it.
 
-| ChangeID | Worker             | Day to be submitted |
+| ChangeID | Worker             | Date to be submitted |
 | ------- | ------------------ | ------------------- |
 | 1       | Carlos and Alberto | 27-en               |
 | 2       | Alberto            | 02-feb              |

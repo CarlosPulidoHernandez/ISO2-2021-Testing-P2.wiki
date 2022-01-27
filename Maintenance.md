@@ -75,3 +75,5 @@ Possible changes that are not going to be made:
 | 9       | Carlos             | 02-feb              |
 | 10      | Carlos             | 02-feb              |
 | 11      | Carlos             | 02-feb              |
+
+Once the name of the package has been changed, we would work individually in each change.

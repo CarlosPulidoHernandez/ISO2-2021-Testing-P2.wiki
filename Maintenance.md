@@ -61,3 +61,17 @@ Possible changes that are not going to be made:
 * **A method should have only one exit point, and that should be the last statement in the method**. This is a minor change that is not really important. In addition, personally we think that in some cases it can simplified the code instead of making it too complicated.
 * **Found 'DD'-anomaly for variable 'price'**. This change is because a recently defined variable is redefined. This is ominous but don’t have to be a bug.
 * **Possible God class**. It has such a really big impact redefining this class and the different functionalities of it, that we consider is not even worth it to change it.
+
+| ErrorID | Worker             | Day to be submitted |
+| ------- | ------------------ | ------------------- |
+| 1       | Carlos and Alberto | 29                  |
+| 2       | Alberto            | 02-feb              |
+| 3       | Alberto            | 02-feb              |
+| 4       | Alberto            | 02-feb              |
+| 5       | Alberto            | 02-feb              |
+| 6       | Alberto            | 02-feb              |
+| 7       | Carlos             | 02-feb              |
+| 8       | Carlos             | 02-feb              |
+| 9       | Carlos             | 02-feb              |
+| 10      | Carlos             | 02-feb              |
+| 11      | Carlos             | 02-feb              |

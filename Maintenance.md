@@ -3,7 +3,7 @@
 We must **define a maintenance plan** and execute it. In order to define it, we should take take into account the PMD and Findbugs reports. We have to **prioritize bugs or code smells** such tools detected and decide what we are gonna to fix.
 
 ## Maintenance Plan
-Firstly we have **modified the pom** we already had in order to **generate** all the necessary **reports** to execute the maintenance work. Then, we have created a **branch** known as `Maintenance` from the main one.
+Firstly we have **modified the pom** we already had in order to **generate** all the necessary **reports** to execute the maintenance work. Then, we haveThe idea is creating two **branches** known as `Maintenance Branch 1` and `Maintenance Branch 2`  from the main one. In the first branch Alberto will commit the necessary changes from the Exception and Person classes, therefore Carlos will commit the necessary changes from the Transport class in the second branch. When the necessary maintenance changes are done, a pull & request petition will be made to add the changes to the main branch.
 
 ### Plugins Added through maven
 

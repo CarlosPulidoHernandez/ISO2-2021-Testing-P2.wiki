@@ -86,7 +86,7 @@ _**Maintenance-Branch-2**_ In this branch, **Carlos** committed the changes for 
 
 ### Integration of the changes
 
-Once all the changes are committed, we **had merged the branches** created for each developer with the Maintenance branch. So we can see the final state with all the changes
+Once all the changes are committed, we **had merged the branches** created by each developer with the Maintenance branch. So we can see the final state with all the changes
 
 #### Final State
 

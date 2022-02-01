@@ -76,6 +76,8 @@ Possible changes that are not going to be made:
 | 10      | Carlos             | 02-feb              |
 | 11      | Carlos             | 02-feb              |
 
+We are going to **create an issue for each change** in order to track the possible changes we made.
+
 Once the name of the package has been changed, we would **work individually** in each change. In order to do that, each worker has created a branch for developing the changes.
 
 _**Maintenance-Branch-1**_ In this branch, **Alberto** committed the changes for the maintenance part.

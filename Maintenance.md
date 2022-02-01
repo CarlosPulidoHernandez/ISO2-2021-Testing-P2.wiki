@@ -84,14 +84,15 @@ _**Maintenance-Branch-2**_ In this branch, **Carlos** committed the changes for 
 
 ### Integration of the changes
 
-Once all the changes are committed, we had merged the branches created for each developer with the Maintenance branch. So we can see the final state with all the changes
+Once all the changes are committed, we **had merged the branches** created for each developer with the Maintenance branch. So we can see the final state with all the changes
 
 #### Final State
 
 
+In this state, we can see how we have **fixed all the problems** that we decided to change.
 
 #### Release
 
-
+Once, all the changes are in the maintenance branch, we **merge then into main** to create a new **release**. In this release the **version (M.m.p)** changes as we have made some changes **incrementing the patch version**.
  
 

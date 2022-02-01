@@ -76,4 +76,22 @@ Possible changes that are not going to be made:
 | 10      | Carlos             | 02-feb              |
 | 11      | Carlos             | 02-feb              |
 
-Once the name of the package has been changed, we would work individually in each change.
+Once the name of the package has been changed, we would **work individually** in each change. In order to do that, each worker has created a branch for developing the changes.
+
+_**Maintenance-Branch-1**_ In this branch, **Alberto** committed the changes for the maintenance part.
+
+_**Maintenance-Branch-2**_ In this branch, **Carlos** committed the changes for the maintenance part.
+
+### Integration of the changes
+
+Once all the changes are committed, we had merged the branches created for each developer with the Maintenance branch. So we can see the final state with all the changes
+
+#### Final State
+
+
+
+#### Release
+
+
+ 
+

@@ -92,6 +92,7 @@ Once all the changes are committed, we **had merged the branches** created by ea
 
 #### Final State
 
+[![Maintenance-p9.png](https://i.postimg.cc/kGckDVnM/Maintenance-p9.png)](https://postimg.cc/m1Pd5gzK)
 
 In this state, we can see how we have **fixed all the problems** that we decided to change.
 

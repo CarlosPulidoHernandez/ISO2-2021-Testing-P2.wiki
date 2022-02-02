@@ -40,6 +40,8 @@ There are some changes that can be done in order to **significantly improve** ou
 | Transport    | Avoid excesively long variable names like essentialProfesion                                  | 7                                   | LOW    | Helps reading comprehension for future developers when doing maintenance, we just have to change variable name                                   |
 | Transport    | Possible God class                                                                            | 5                                   | HIGH   | We would have to restructure the code as this error message is beacuse the Class do too many things. It is related with OOP                      |    
 
+All these changes are **preventive**, as there is not a change in the requirements. They are just **good practices** for better comprehension.
+
 After analyzing the possible changes and their impact. We decided to make the following changes:
                           
 | ChangeID | Class        | ErrorMsg                                                                                      | Lines                               | Priority |
